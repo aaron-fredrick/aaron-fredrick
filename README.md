@@ -1,87 +1,62 @@
-<div align="center">
+<h1>Aaron Fredrick</h1>
 
-# Aaron Fredrick
+<p><strong>Engineering at the intersection of machines, software and infrastructure.</strong></p>
 
-### Engineering at the intersection of machines, software and infrastructure.
+<p>Mechatronics Engineering undergraduate · Software development · Systems & infrastructure</p>
 
-Mechatronics Engineering · Software Development · Networks · DevOps
+<hr>
 
-<img src="./assets/engineering-systems.svg" width="100%" alt="Minimal line illustration of connected engineering systems" />
+I’m interested in how complete engineering systems are designed and made to work: physical hardware, embedded software, communication, applications and the infrastructure behind them.
 
-</div>
+My work moves between these layers. I build software, experiment with microcontrollers and connected devices, work with networks and backend systems, and explore how automation and applied AI can solve practical engineering problems.
 
----
+## Engineering interests
 
-## Integrated Engineering Systems
+| Physical systems | Software systems |
+|:--|:--|
+| Mechatronics, electronics, embedded systems, control and robotics. | C/C++, backend development, systems programming and applied AI. |
 
-I study **Mechatronics Engineering at Curtin University Colombo** and work across the layers that make engineered systems function as a whole.
+| Connectivity | Infrastructure |
+|:--|:--|
+| Networks, communication protocols, IoT and distributed systems. | DevOps, automation, observability, Linux and self-hosted services. |
 
-A physical device does not exist in isolation. It has electronics and firmware, communicates through protocols, relies on software to process information, and often depends on networks and infrastructure to remain useful. I'm interested in designing and understanding those connections — from the hardware interface all the way to deployment, monitoring and operation.
+## Selected work
 
-The common thread in my work is **making different engineering layers work together**: hardware with software, devices with services, and applications with the infrastructure beneath them.
+**Embedded systems & control**
 
-## The Areas I Work Across
+- [MXEN2003 — Wireless Robot System](https://github.com/aaron-fredrick/MXEN2003) — Two-unit robot with joystick control, UDP telemetry, sensor feedback and autonomous maze navigation.  
+  <sub>C/C++ · ATmega2560 · ESP8266</sub>
+- [Singularity](https://github.com/aaron-fredrick/Singularity) — Interactive S-plane visualizer for Laplace-domain transfer functions, poles, zeros and phase behaviour.  
+  <sub>C · SDL2 · Control theory</sub>
 
-| **Physical systems** | **Software systems** | **Connectivity** | **Infrastructure** |
-|:---:|:---:|:---:|:---:|
-| Mechatronics<br>Electronics<br>Control<br>Robotics | C/C++<br>Backend<br>Systems programming<br>Applied AI | Networks<br>Protocols<br>Distributed systems<br>IoT | DevOps<br>Automation<br>Observability<br>Self-hosting |
+**Networking & distributed systems**
 
-## Selected Work
+- [Net-Vanguard](https://github.com/aaron-fredrick/Net-Vanguard) — Windows network monitoring and firewall management, using ETW telemetry and a separated privileged daemon.  
+  <sub>C# · .NET 8 · ETW · WinUI 3</sub>
+- [Kairo](https://github.com/aaron-fredrick/kairo) — Self-hosted real-time communication platform with WebSockets, persistent storage and Redis-based coordination.  
+  <sub>Python · FastAPI · Redis · PostgreSQL</sub>
 
-Projects are grouped by the engineering problems they explore, rather than by programming language.
+**Software & engineering tools**
 
-### Physical systems & control
+- [FD Calculator](https://github.com/aaron-fredrick/FD-Calculator) — Fixed-deposit analysis and optimization with a shared calculation engine.  
+  <sub>JavaScript</sub>
+- [Filebin Python Client](https://github.com/aaron-fredrick/filebin) — Unofficial, typed, async-first Python client and CLI for the Filebin.net API.  
+  <sub>Python · asyncio</sub>
 
-**[MXEN2003 — Wireless Robot System](https://github.com/aaron-fredrick/MXEN2003)**  
-A two-unit robot system combining joystick control, UDP telemetry, sensor feedback and autonomous maze navigation.
+## Technologies
 
-<sub>C/C++ · ATmega2560 · ESP8266 · Embedded systems</sub>
+**Languages** · C · C++ · Python · C# · Rust · JavaScript · TypeScript
 
-**[Singularity — S-Plane Visualizer](https://github.com/aaron-fredrick/Singularity)**  
-An interactive tool for exploring Laplace-domain transfer functions, poles and zeros, phase trails, domain coloring and audio sonification.
+**Embedded** · ESP32 · ESP-IDF · PlatformIO · AVR · ESP8266 · UART · Modbus
 
-<sub>C · SDL2 · Control theory · Numerical methods</sub>
+**Software** · ASP.NET Core · .NET · FastAPI · Node.js · REST · WebSockets
 
-### Networked systems & infrastructure
+**Data** · PostgreSQL · SQLite · Redis
 
-**[Net-Vanguard](https://github.com/aaron-fredrick/Net-Vanguard)**  
-A Windows network monitoring and firewall management application. Uses ETW for network telemetry and separates its elevated daemon from the desktop interface through named-pipe communication.
+**Systems** · Windows · Linux · Networking · Distributed systems · Self-hosting · Docker
 
-<sub>C# · .NET 8 · ETW · WinUI 3 · SQLite</sub>
-
-**[Kairo](https://github.com/aaron-fredrick/kairo)**  
-A self-hosted, distributed real-time communication platform with WebSocket messaging, persistent storage and Redis-based event coordination between application nodes.
-
-<sub>Python · FastAPI · WebSockets · Redis · PostgreSQL</sub>
-
-### Software & engineering tools
-
-**[FD Calculator](https://github.com/aaron-fredrick/FD-Calculator)**  
-A JavaScript-based fixed-deposit analysis and optimization tool, with a shared calculation engine intended for command-line and browser interfaces.
-
-<sub>JavaScript · Financial modelling · Optimization</sub>
-
-**[Filebin Python Client](https://github.com/aaron-fredrick/filebin)**  
-An unofficial, typed, async-first Python client and command-line interface for the Filebin.net API.
-
-<sub>Python · asyncio · API design · CLI</sub>
-
-## Technical Toolkit
-
-| Engineering layer | Tools and technologies |
-|---|---|
-| **Device & firmware** | C · C++ · ESP32 · ESP-IDF · PlatformIO · AVR · ESP8266 · UART · Modbus |
-| **Software & services** | Python · C# · Rust · JavaScript · TypeScript · ASP.NET Core · FastAPI · Node.js |
-| **Data & communication** | PostgreSQL · SQLite · Redis · REST · WebSockets · UDP |
-| **Infrastructure & operations** | Windows · Linux · Networking · Distributed systems · Self-hosting · Docker · Monitoring |
-| **Applied AI** | Local LLMs · Model integration · Intelligent automation |
+**Applied AI** · Local LLMs · Model integration · Intelligent automation
 
 ---
-
-<div align="center">
 
 [GitHub](https://github.com/aaron-fredrick)
-
-<sub>MECHATRONICS / SOFTWARE / CONNECTIVITY / INFRASTRUCTURE</sub>
-
-</div>
