@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering systems: physical, software, connected and operational</title>
+  <desc id="desc">A dark technical illustration connecting physical systems, software, networks and infrastructure around an integrated engineering core.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101923"/>
+      <stop offset="1" stop-color="#172b35"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8c5"/>
+      <stop offset="1" stop-color="#76b7ff"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#8ba3b5" stroke-opacity=".10" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+  <path d="M0 270H1200" stroke="#9bb0bf" stroke-opacity=".14"/>
+  <path d="M40 38H290L318 66H440M1160 38H950L922 66H790M40 302H250L278 274H390M1160 302H980L952 274H820" fill="none" stroke="#7892a5" stroke-opacity=".32" stroke-width="1.5"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+    <path d="M276 105H420L470 155H510"/>
+    <path d="M924 105H780L730 155H690"/>
+    <path d="M276 235H420L470 185H510"/>
+    <path d="M924 235H780L730 185H690"/>
+  </g>
+  <g fill="#67e8c5" filter="url(#glow)">
+    <circle cx="276" cy="105" r="4"/><circle cx="924" cy="105" r="4"/>
+    <circle cx="276" cy="235" r="4"/><circle cx="924" cy="235" r="4"/>
+    <circle cx="510" cy="170" r="3"/><circle cx="690" cy="170" r="3"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="64" y="82" fill="#67e8c5" font-size="11" letter-spacing="2.5">01 / PHYSICAL</text>
+    <text x="64" y="108" fill="#e5edf2" font-size="20" font-weight="600">Embedded · Control · Robotics</text>
+    <text x="64" y="128" fill="#9db0bd" font-size="12">Sensing, actuation and real-world behaviour</text>
+    <text x="1136" y="82" text-anchor="end" fill="#76b7ff" font-size="11" letter-spacing="2.5">02 / SOFTWARE</text>
+    <text x="1136" y="108" text-anchor="end" fill="#e5edf2" font-size="20" font-weight="600">Systems · Backend · AI</text>
+    <text x="1136" y="128" text-anchor="end" fill="#9db0bd" font-size="12">Reliable computation and application design</text>
+    <text x="64" y="214" fill="#67e8c5" font-size="11" letter-spacing="2.5">03 / CONNECTIVITY</text>
+    <text x="64" y="240" fill="#e5edf2" font-size="20" font-weight="600">Networks · Protocols · IoT</text>
+    <text x="64" y="260" fill="#9db0bd" font-size="12">Communication across devices and services</text>
+    <text x="1136" y="214" text-anchor="end" fill="#76b7ff" font-size="11" letter-spacing="2.5">04 / OPERATIONS</text>
+    <text x="1136" y="240" text-anchor="end" fill="#e5edf2" font-size="20" font-weight="600">Infrastructure · DevOps</text>
+    <text x="1136" y="260" text-anchor="end" fill="#9db0bd" font-size="12">Deployment, automation and observability</text>
+  </g>
+  <g>
+    <rect x="448" y="112" width="304" height="116" rx="12" fill="#132630" stroke="#6bdcc6" stroke-opacity=".65"/>
+    <rect x="458" y="122" width="284" height="96" rx="8" fill="none" stroke="#6bdcc6" stroke-opacity=".18"/>
+    <text x="600" y="157" text-anchor="middle" fill="#8da8b7" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" letter-spacing="3">THE COMMON THREAD</text>
+    <text x="600" y="185" text-anchor="middle" fill="#f1f6f8" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">ENGINEERING</text>
+    <text x="600" y="205" text-anchor="middle" fill="url(#accent)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="2">SYSTEMS THAT WORK</text>
+  </g>
+  <text x="40" y="324" fill="#7892a5" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.8">AARON FREDRICK  /  MECHATRONICS × SOFTWARE × INFRASTRUCTURE</text>
+  <text x="1160" y="324" text-anchor="end" fill="#7892a5" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.8">INTEGRATED SYSTEMS</text>
+</svg>
