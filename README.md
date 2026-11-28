@@ -1,114 +1,120 @@
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · aaron-fredrick</sub></p>
-<h1>Aaron Fredrick</h1>
-<h2>Backend or systems engineer</h2>
-<p>Open source coder</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Building at @Byte-Ocelots </sub></p>
-<p><a href="https://github.com/aaron-fredrick">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/108699820?u=d22ce78f3f21bc25aaa1304561d6d694608a5789&amp;v=4" width="180" alt="Aaron Fredrick GitHub avatar" />
-</td>
-</tr>
-</table>
+# Aaron Fredrick
+
+**Mechatronics Engineering Undergraduate**  
+Software Development · Systems Engineering · Applied AI
+
+Building software and engineering systems across the boundary between the digital and physical worlds.
+
+[GitHub](https://github.com/aaron-fredrick)
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+---
+
+## About
+
+I'm a Mechatronics Engineering undergraduate at **Curtin University Colombo**, interested in building reliable software and practical engineering systems.
+
+My work and interests span low-level programming, backend development, distributed systems, networking, embedded systems, industrial automation, and applied AI. I enjoy understanding how systems work end to end — from hardware interfaces and communication protocols to services, infrastructure, and user-facing applications.
+
+- **Software:** systems programming, backend services, APIs, and application architecture.
+- **Embedded & automation:** microcontrollers, hardware communication, and control-oriented projects.
+- **Infrastructure:** networking, self-hosted services, distributed systems, and DevOps.
+- **Research interests:** applied AI, local language models, and intelligent engineering systems.
+
+## Selected Work
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Jupyter Notebook · Python · C#</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>27 repositories · 75 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>2,844 contributions · 83 active days</p></td>
-</tr>
-</table>
+<td width="50%" valign="top">
 
-<p><sub>Open source coder</sub></p>
+### [Net-Vanguard](https://github.com/aaron-fredrick/Net-Vanguard)
 
-<h2>Proof at a glance</h2>
+A Windows network monitoring and firewall management application. Uses ETW for network telemetry and separates its elevated daemon from the desktop interface through named-pipe communication.
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>27</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>75</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>2,844</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>21</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+**C# · .NET 8 · ETW · WinUI 3 · SQLite**
 
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=aaron-fredrick"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=aaron-fredrick&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F108699820%3Fu%3Dd22ce78f3f21bc25aaa1304561d6d694608a5789%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=aaron-fredrick&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F108699820%3Fu%3Dd22ce78f3f21bc25aaa1304561d6d694608a5789%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Aaron Fredrick GitHub proof metrics" />
-</picture></a>
-</p>
-
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=aaron-fredrick&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F108699820%3Fu%3Dd22ce78f3f21bc25aaa1304561d6d694608a5789%26v%3D4&repos=aaron-fredrick%2FFD-Calculator%2Caaron-fredrick%2FSingularity%2Caaron-fredrick%2Ffilebin&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=aaron-fredrick&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F108699820%3Fu%3Dd22ce78f3f21bc25aaa1304561d6d694608a5789%26v%3D4&repos=aaron-fredrick%2FFD-Calculator%2Caaron-fredrick%2FSingularity%2Caaron-fredrick%2Ffilebin&v=recruiter-projects-1&mode=dark" width="100%" alt="Aaron Fredrick selected projects" />
-</picture>
 </td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/aaron-fredrick/FD-Calculator">FD-Calculator</a></h3>
-<p>A multi-bank fixed deposit investment simulator and calculator. Compare investment strategies, optimize FD allocations, and forecast returns with inte</p>
-<p><sub>JavaScript · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/aaron-fredrick/FD-Calculator">Read the repository →</a></p>
+<td width="50%" valign="top">
+
+### [Kairo](https://github.com/aaron-fredrick/kairo)
+
+A self-hosted, distributed real-time communication platform with WebSocket messaging, persistent storage, and Redis-based event coordination between application nodes.
+
+**Python · FastAPI · WebSockets · Redis · PostgreSQL**
+
 </td>
 </tr>
-</table>
-
-<table width="100%">
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/aaron-fredrick/Singularity">Singularity</a></h3><p>High-performance S-plane visualizer for Laplace Transform transfer functions. Real-time mapping of poles and zeros to color gradients, phase trails, a</p><p><sub>C · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/aaron-fredrick/filebin">filebin</a></h3><p>API wrapper for Filebin.net</p><p><sub>Python · ⭐ 1</sub></p></td>
+<td width="50%" valign="top">
+
+### [Singularity](https://github.com/aaron-fredrick/Singularity)
+
+An interactive S-plane visualizer for exploring Laplace-domain transfer functions, poles, zeros, phase trails, domain coloring, and audio sonification.
+
+**C · SDL2 · Control Theory · Structure of Arrays**
+
+</td>
+<td width="50%" valign="top">
+
+### [FD Calculator](https://github.com/aaron-fredrick/FD-Calculator)
+
+A JavaScript-based fixed-deposit analysis and optimization tool, with a shared calculation engine intended for both command-line and browser interfaces.
+
+**JavaScript · Financial Modelling · Optimization**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Filebin Python Client](https://github.com/aaron-fredrick/filebin)
+
+An unofficial, typed, async-first Python client and command-line interface for the Filebin.net API.
+
+**Python · asyncio · API Client · CLI**
+
+</td>
+<td width="50%" valign="top">
+
+### [MXEN2003 Microcontroller Project](https://github.com/aaron-fredrick/MXEN2003)
+
+A two-unit wireless robot system with joystick control, UDP telemetry, sensor feedback, and autonomous maze navigation.
+
+**C/C++ · ATmega2560 · ESP8266 · Embedded Systems**
+
+</td>
 </tr>
 </table>
 
-<h2>Technical toolkit</h2>
+## Technical Toolkit
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=aaron-fredrick&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F108699820%3Fu%3Dd22ce78f3f21bc25aaa1304561d6d694608a5789%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=aaron-fredrick&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F108699820%3Fu%3Dd22ce78f3f21bc25aaa1304561d6d694608a5789%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Aaron Fredrick technology stack" />
-</picture>
-</p>
+| Area | Technologies and topics |
+|---|---|
+| **Languages** | C, C++, Python, C#, Rust, JavaScript, TypeScript |
+| **Backend & APIs** | ASP.NET Core, .NET, FastAPI, Node.js, REST, WebSockets |
+| **Data & Messaging** | PostgreSQL, SQLite, Redis |
+| **Embedded Systems** | ESP32, ESP-IDF, PlatformIO, AVR, ESP8266, UART, Modbus |
+| **Systems & Infrastructure** | Windows, Linux, networking, distributed systems, self-hosting, Docker |
+| **AI & Research** | Applied AI, local LLMs, model integration, intelligent automation |
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>27% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>23% of public code</sub></td>
-<td width="20%" align="center"><strong>C#</strong><br /><sub>19% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>18% of public code</sub></td>
-<td width="20%" align="center"><strong>C</strong><br /><sub>7% of public code</sub></td>
-</tr>
-</table>
+*This is a working overview of technologies I've used and areas I'm actively exploring, not a claim of equal proficiency across the entire stack.*
 
-<h2>Consistency signal</h2>
+## Currently Exploring
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=aaron-fredrick&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F108699820%3Fu%3Dd22ce78f3f21bc25aaa1304561d6d694608a5789%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=aaron-fredrick&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F108699820%3Fu%3Dd22ce78f3f21bc25aaa1304561d6d694608a5789%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Aaron Fredrick contribution activity" />
-</picture>
-</p>
+- Developing portable, reusable embedded software libraries.
+- Building network-aware and distributed applications.
+- Improving self-hosted infrastructure and local AI services.
+- Applying software and AI techniques to practical engineering problems.
 
-<hr />
+---
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/aaron-fredrick">GitHub</a></td>
-</tr>
-</table>
+<div align="center">
 
-<p align="center"><sub>Aaron Fredrick · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=aaron-fredrick">GitSkins</a></sub></p>
+[GitHub Profile](https://github.com/aaron-fredrick)
+
+*Software, systems, and engineering — built with curiosity and tested in practice.*
+
+</div>
