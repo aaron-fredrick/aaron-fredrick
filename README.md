@@ -7,7 +7,9 @@ Software Development · Systems Engineering · Applied AI
 
 Building software and engineering systems across the boundary between the digital and physical worlds.
 
-[GitHub](https://github.com/aaron-fredrick)
+[About](#about) · [Selected Work](#selected-work) · [Toolkit](#technical-toolkit) · [Currently Exploring](#currently-exploring)
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python,rust,cs,dotnet,js,ts,postgres,redis,linux,git&perline=12" alt="Technologies: C, C++, Python, Rust, C sharp, .NET, JavaScript, TypeScript, PostgreSQL, Redis, Linux and Git" />
 
 </div>
 
@@ -34,7 +36,7 @@ My work and interests span low-level programming, backend development, distribut
 
 A Windows network monitoring and firewall management application. Uses ETW for network telemetry and separates its elevated daemon from the desktop interface through named-pipe communication.
 
-**C# · .NET 8 · ETW · WinUI 3 · SQLite**
+<sub>C# · .NET 8 · ETW · WinUI 3 · SQLite</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -43,7 +45,7 @@ A Windows network monitoring and firewall management application. Uses ETW for n
 
 A self-hosted, distributed real-time communication platform with WebSocket messaging, persistent storage, and Redis-based event coordination between application nodes.
 
-**Python · FastAPI · WebSockets · Redis · PostgreSQL**
+<sub>Python · FastAPI · WebSockets · Redis · PostgreSQL</sub>
 
 </td>
 </tr>
@@ -54,7 +56,7 @@ A self-hosted, distributed real-time communication platform with WebSocket messa
 
 An interactive S-plane visualizer for exploring Laplace-domain transfer functions, poles, zeros, phase trails, domain coloring, and audio sonification.
 
-**C · SDL2 · Control Theory · Structure of Arrays**
+<sub>C · SDL2 · Control Theory · Structure of Arrays</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -63,7 +65,7 @@ An interactive S-plane visualizer for exploring Laplace-domain transfer function
 
 A JavaScript-based fixed-deposit analysis and optimization tool, with a shared calculation engine intended for both command-line and browser interfaces.
 
-**JavaScript · Financial Modelling · Optimization**
+<sub>JavaScript · Financial Modelling · Optimization</sub>
 
 </td>
 </tr>
@@ -74,7 +76,7 @@ A JavaScript-based fixed-deposit analysis and optimization tool, with a shared c
 
 An unofficial, typed, async-first Python client and command-line interface for the Filebin.net API.
 
-**Python · asyncio · API Client · CLI**
+<sub>Python · asyncio · API Client · CLI</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -83,7 +85,7 @@ An unofficial, typed, async-first Python client and command-line interface for t
 
 A two-unit wireless robot system with joystick control, UDP telemetry, sensor feedback, and autonomous maze navigation.
 
-**C/C++ · ATmega2560 · ESP8266 · Embedded Systems**
+<sub>C/C++ · ATmega2560 · ESP8266 · Embedded Systems</sub>
 
 </td>
 </tr>
