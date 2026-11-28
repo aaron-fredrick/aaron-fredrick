@@ -1,10 +1,10 @@
-<h1>Aaron Fredrick</h1>
+# Aaron Fredrick
 
-<p><strong>Engineering at the intersection of machines, software and infrastructure.</strong></p>
+**Engineering at the intersection of machines, software and infrastructure.**
 
-<p>Mechatronics Engineering undergraduate · Software development · Systems & infrastructure</p>
+Mechatronics Engineering undergraduate · Software development · Systems & infrastructure
 
-<hr>
+---
 
 I’m interested in how complete engineering systems are designed and made to work: physical hardware, embedded software, communication, applications and the infrastructure behind them.
 
